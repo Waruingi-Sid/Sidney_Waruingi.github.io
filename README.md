@@ -1,34 +1,45 @@
 # Sidney Waruingi | Cloud Network Security Engineer
-📍 Nairobi, Kenya (Available for Global Remote & Contract Roles)
-📧 sidwaruingi@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/sidney-waruingi-)
+📍 Nairobi, Kenya (Available for Global Remote & Contract Roles)  
+📧 [sidwaruingi@gmail.com](mailto:sidwaruingi@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/sidney-waruingi-) | 💻 [GitHub](https://github.com)
+
+---
 
 ## 🚀 About Me
-Senior Infrastructure Specialist transitioning 9+ years of enterprise IT experience into cloud-native network automation, zero-trust architectures, and DevSecOps engineering.
+Senior Infrastructure Specialist transitioning 9+ years of enterprise IT experience into cloud-native network automation, zero-trust architectures, and DevSecOps engineering. Passionate about replacing manual, error-prone network administration with automated, auditable, and resilient security workflows.
+
+---
+
+## 🛠️ Core Technical Stack
+* **Network Security & Firewalls:** Sophos NGFW, Zero-Trust Segmentation, VLANs & 802.1Q Trunking, ACLs, DMZ Design, IPsec & WireGuard VPNs
+* **Automation & Infrastructure as Code:** Python (Netmiko, Paramiko), YAML, Terraform, Git/GitHub, Bash
+* **Cloud & Virtualization:** AWS / Azure VPC Networking, IAM, Proxmox VE, Linux (Ubuntu, Kali), Windows Server
+* **Observability & Packet Analysis:** SNMP Monitoring, Prometheus, Grafana, Wireshark, Tshark, Nmap
 
 ---
 
 ## 📂 Engineering Portfolio
 
 ### 🛠️ 1. Automated Configuration Auditor (Network Automation)
-*   **Core Tech:** Python, Netmiko, Git, SSH, YAML
-*   **Status:** ⏳ *In Progress (Starts Day 1)*
-*   **Description:** An automated network security tool that pulls configurations from live/simulated environments, audits them against security baselines, and versions them automatically.
-*   **Code Repository:** `[Link to network-automation-lab coming soon]`
+* **Core Tech:** Python, Netmiko, Git, SSH, YAML
+* **Status:** 🚧 *Active Build (Phase 1)*
+* **Code Repository:** [Waruingi-Sid/network-automation-auditor](https://github.com/network-automation-auditor)
+* **Description:** An automated network security tool that pulls configurations from live and simulated environments, audits them against hardened security baselines, flags compliance drift, and versions changes automatically via Git.
 
-### 🛡️ 2. Zero-Trust Corporate Enclave (Enterprise Security)
-*   **Core Tech:** Sophos NGFW, VLAN Segmentation, DMZ Architecture
-*   **Status:** ⏳ *Scheduled (Week 2)*
-*   **Description:** Production-grade network isolation and micro-segmentation blueprint enforcing strict access control lists across corporate departments.
+### 📊 2. Enterprise Infrastructure & Network Monitoring (Observability)
+* **Core Tech:** SNMP, Linux, Syslog, Firewalls & Managed Switches
+* **Status:** ⏳ *Queued (Phase 2)*
+* **Code Repository:** [Waruingi-Sid/IT-Monitoring](https://github.com/IT-Monitoring)
+* **Description:** Centralized infrastructure monitoring and alerting blueprint designed to track uptime, interface health, and performance telemetry across firewalls, switches, servers, and endpoints.
 
-### ☁️ 3. Secure Hybrid-Cloud Bridge (Multi-Cloud Networking)
-*   **Core Tech:** AWS/Azure VPC, IPsec VPN, Routing Tables, IAM
-*   **Status:** ⏳ *Scheduled (Week 3)*
-*   **Description:** Cross-environment architecture bridging physical/simulated infrastructure to secure public cloud segments via encrypted tunnels.
+### 🛡️ 3. Zero-Trust Corporate Enclave (Enterprise Security)
+* **Core Tech:** Sophos NGFW, VLAN Segmentation, DMZ Architecture
+* **Status:** ⏳ *Scheduled (Phase 3)*
+* **Description:** Production-grade network isolation and micro-segmentation blueprint enforcing strict inter-VLAN access control lists across corporate departments, guest networks, and shared hardware.
 
-### ⚙️ 4. Automated DevSecOps Cloud Deploy (Infrastructure as Code)
-*   **Core Tech:** Terraform, Infrastructure as Code, Prometheus, Grafana
-*   **Status:** ⏳ *Scheduled (Week 4)*
-*   **Description:** Fully declared immutable infrastructure-as-code deployment with integrated real-time performance and threat telemetry monitoring.
+### ☁️ 4. Secure Hybrid-Cloud Bridge & DevSecOps Deploy
+* **Core Tech:** AWS/Azure VPC, Terraform, IPsec VPN, Prometheus, Grafana
+* **Status:** ⏳ *Scheduled (Phase 4)*
+* **Description:** Cross-environment architecture bridging on-premises infrastructure to secure cloud segments via encrypted tunnels, deployed via Infrastructure as Code with integrated threat and performance telemetry.
 
 ---
 *References and technical deep-dives available upon request.*
