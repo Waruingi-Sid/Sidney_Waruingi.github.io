@@ -1,6 +1,6 @@
 # Sidney Waruingi | Cloud Network Security Engineer
 📍 Nairobi, Kenya (Available for Global Remote & Contract Roles)  
-📧 [sidwaruingi@gmail.com](mailto:sidwaruingi@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/sidney-waruingi-) | 💻 [GitHub](https://github.com)
+📧 [sidwaruingi@gmail.com](mailto:sidwaruingi@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/sidney-waruingi-) | 💻 [GitHub](https://github.com/Waruingi-Sid)
 
 ---
 
