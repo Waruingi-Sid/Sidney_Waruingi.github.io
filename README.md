@@ -28,7 +28,7 @@ Senior Infrastructure Specialist transitioning 9+ years of enterprise IT experie
 ### 📊 2. Enterprise Infrastructure & Network Monitoring (Observability)
 * **Core Tech:** SNMP, Linux, Syslog, Firewalls & Managed Switches
 * **Status:** ⏳ *Queued (Phase 2)*
-* **Code Repository:** [Waruingi-Sid/IT-Monitoring](https://github.com)
+* **Code Repository:** [Waruingi-Sid/IT-Monitoring](https://github.com/Waruingi-Sid/IT-Monitoring)
 * **Description:** Centralized infrastructure monitoring and alerting blueprint designed to track uptime, interface health, and performance telemetry across firewalls, switches, servers, and endpoints.
 
 ### 🛡️ 3. Zero-Trust Corporate Enclave (Enterprise Security)
