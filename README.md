@@ -22,13 +22,13 @@ Senior Infrastructure Specialist transitioning 9+ years of enterprise IT experie
 ### 🛠️ 1. Automated Configuration Auditor (Network Automation)
 * **Core Tech:** Python, Netmiko, Git, SSH, YAML
 * **Status:** 🚧 *Active Build (Phase 1)*
-* **Code Repository:** [Waruingi-Sid/network-automation-auditor](https://github.com/network-automation-auditor)
+* **Code Repository:** [Waruingi-Sid/network-automation-auditor](https://github.com)
 * **Description:** An automated network security tool that pulls configurations from live and simulated environments, audits them against hardened security baselines, flags compliance drift, and versions changes automatically via Git.
 
 ### 📊 2. Enterprise Infrastructure & Network Monitoring (Observability)
 * **Core Tech:** SNMP, Linux, Syslog, Firewalls & Managed Switches
 * **Status:** ⏳ *Queued (Phase 2)*
-* **Code Repository:** [Waruingi-Sid/IT-Monitoring](https://github.com/IT-Monitoring)
+* **Code Repository:** [Waruingi-Sid/IT-Monitoring](https://github.com)
 * **Description:** Centralized infrastructure monitoring and alerting blueprint designed to track uptime, interface health, and performance telemetry across firewalls, switches, servers, and endpoints.
 
 ### 🛡️ 3. Zero-Trust Corporate Enclave (Enterprise Security)
