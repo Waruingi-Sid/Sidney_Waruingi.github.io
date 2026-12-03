@@ -7,7 +7,7 @@
 ## 🚀 About Me
 Senior Infrastructure Specialist transitioning 9+ years of enterprise IT experience into cloud-native network automation, zero-trust architectures, and DevSecOps engineering. Passionate about replacing manual, error-prone network administration with automated, auditable, and resilient security workflows.
 
----
+--- 
 
 ## 🛠️ Core Technical Stack
 * **Network Security & Firewalls:** Sophos NGFW, Zero-Trust Segmentation, VLANs & 802.1Q Trunking, ACLs, DMZ Design, IPsec & WireGuard VPNs
